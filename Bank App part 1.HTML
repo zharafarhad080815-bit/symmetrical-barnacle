@@ -1,0 +1,25 @@
+<!--In class you built the structure of a calculator in HTML — a stack of containers holding a display area and a keyboard of buttons. Now you build the structure of a Bank App the same way: containers nested inside containers, holding a balance display, an amount box, and two buttons. This part is HTML only. No CSS, no JavaScript. When you finish it will look plain — black text on a white page, everything stacked in the top-left corner. That is correct. Styling is Part 2, and the buttons start working in Part 3.-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bank App</title>
+    </head>
+    <body>
+        <h1>Bank App</h1>
+        <div id="container">
+            <div id="bank-app">
+                <div id="balance-display">
+                    <p>Balance: $0.00</p>
+                </div>
+                <div id="amount-box">
+                    <label for="amount">Enter Amount:</label>
+                    <input type="number" id="amount" name="amount" step="0.01">
+                </div>
+                <div id="buttons">
+                    <button id="deposit-button">Deposit</button>
+                    <button id="withdraw-button">Withdraw</button>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
